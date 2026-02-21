@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shop - LuxeGlow</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* SHOP PAGE FIX */
+.products{
+padding:50px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+text-align:center;
+transition:0.3s ease;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.card h3{
+margin:12px 0 5px;
+font-size:18px;
+}
+
+.price{
+color:#ff4d6d;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.btn{
+padding:10px 18px;
+background:#ff4d6d;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#e60039;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>LuxeGlow</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li>🛒 Cart (<span id="cart-count">0</span>)</li>
+</ul>
+</nav>
+
+<section class="products">
+
+<!-- 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80">
+<h3>Matte Lipstick</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<img src="https://colorsqueen.com/cdn/shop/files/1_02_1.webp?v=1746178078&width=1500">
+<h3>Liquid Foundation</h3>
+<p class="price">₹899</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<img src="https://www.frenchessence.com/cdn/shop/files/30ML-CHARM-2.jpg?v=1758783530">
+<h3>Luxury Perfume</h3>
+<p class="price">₹1299</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<img src="https://images-cdn.ubuy.co.in/66d8a91fe0b1d73ccc6748b2-skincare-gifts-for-teenage-girls-cherry.jpg">
+<h3>Skincare Kit</h3>
+<p class="price">₹1599</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 5 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80">
+<h3>Compact Powder</h3>
+<p class="price">₹699</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 6 -->
+<div class="card">
+<img src="https://images.meesho.com/images/products/381855069/jxaob_512.webp?width=512">
+<h3>Iconic lquid Highlighter</h3>
+<p class="price">₹799</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 7 -->
+<div class="card">
+<img src="https://images-static.nykaa.com/media/catalog/product/0/7/073516689043250070150_2.jpg?tr=w-500">
+<h3>Blush Palette</h3>
+<p class="price">₹999</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 8 -->
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhvMYG4KwxB-LsXqnpC0PO16zRlwHI61iakA&s">
+<h3>Eye Shadow Kit</h3>
+<p class="price">₹1199</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 9 -->
+<div class="card">
+<img src="https://www.botanichearth.in/cdn/shop/files/3_5c503344-dc61-4a50-b857-fcaf8e5a13ec.jpg?v=1720078214&width=640">
+<h3>Face Serum</h3>
+<p class="price">₹1099</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+<!-- 10 -->
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/51kHjh97WaL._AC_UF1000,1000_QL80_.jpg">
+<h3>Moisturizer Cream</h3>
+<p class="price">₹899</p>
+<button class="btn">Add to Cart</button>
+</div>
+
+</section>
+
+<footer>
+© 2026 LuxeGlow Beauty
+</footer>
+
+</body>
+</html>
